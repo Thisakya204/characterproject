@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Character Viewer</title>
+</head>
+
+<body>
+
+<h2>Select Character</h2>
+
+<select id="character">
+<option value="">Select Character</option>
+<option value="Bugsbunny">Bugsbunny</option>
+<option value="Mickeymouse">Mickeymouse</option>
+<option value="Scoobydoo">Scoobydoo</option>
+<option value="Spongebob">Spongebob</option>
+<option value="Tom">Tom</option>
+</select>
+
+<br><br>
+
+<img id="image" width="200">
+
+<script>
+
+document.getElementById("character").onchange = function(){
+
+var name = this.value;
+
+document.getElementById("image").src = "images/" + name + ".jpg";
+
+}
+
+</script>
+
+</body>
+</html>
